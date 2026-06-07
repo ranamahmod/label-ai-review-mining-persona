@@ -52,4 +52,4 @@ Amazon heavily guards its review pages with bot detection. Results vary by produ
 
 ---
 
-Built by [The Label AI Studios PH](https://instagram.com/thelabelaistudios.ph)
+Built by Rana Mahmod (Contact: mahmodrana24@gmail.com)
